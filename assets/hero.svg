@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" role="img" aria-label="Pham Quoc Huy — Software Engineering, Data &amp; AI">
+  <defs>
+    <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E293B" opacity="0.65" />
+    </pattern>
+    <radialGradient id="glow" cx="78%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#34D399" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#090D16" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentbar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <style>
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .dot-pulse { animation: pulse 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="229" rx="14" fill="#090D16" stroke="#1F2A3D" />
+  <rect x="1" y="1" width="878" height="228" rx="13.5" fill="url(#dotgrid)" />
+  <rect x="1" y="1" width="878" height="228" rx="13.5" fill="url(#glow)" />
+  <rect x="28" y="1" width="160" height="2.5" rx="1.25" fill="url(#accentbar)" />
+
+  <!-- Left column -->
+  <rect x="30" y="28" width="261" height="24" rx="12" fill="#0D2824" stroke="#1B4D3E" />
+  <circle cx="44" cy="40" r="4" fill="#34D399" class="dot-pulse" />
+  <text x="55" y="44" fill="#6EE7B7" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11" font-weight="600">Open to SWE · Data · AI Internships</text>
+
+  <text x="30" y="96" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="33" font-weight="700" letter-spacing="-0.5">Pham Quoc Huy</text>
+  <text x="30" y="124" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Information Technology @ HCMUTE  ·  Ho Chi Minh City</text>
+
+  <text x="30" y="158" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">Building Java/FastAPI backends, SQL &amp; vector data systems,</text>
+  <text x="30" y="177" fill="#CBD5E1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">and practical AI &amp; MCP tooling.</text>
+
+  <text x="30" y="206" fill="#38BDF8" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11">huy593880@gmail.com   ·   github.com/PHamHuy-23</text>
+
+  <!-- Right terminal panel -->
+  <rect x="512" y="26" width="338" height="178" rx="10" fill="#0C1322" stroke="#1F2A3D" />
+  <line x1="512" y1="54" x2="850" y2="54" stroke="#182235" />
+  <circle cx="529" cy="40" r="4" fill="#334155" />
+  <circle cx="543" cy="40" r="4" fill="#334155" />
+  <circle cx="557" cy="40" r="4" fill="#334155" />
+  <text x="574" y="44" fill="#64748B" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11">profile.json</text>
+
+  <text x="528" y="79" fill="#64748B" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11.5">focus       </text>
+  <text x="622" y="79" fill="#38BDF8" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11.5">"SWE · Data · AI Systems"</text>
+
+  <text x="528" y="104" fill="#64748B" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11.5">core_stack  </text>
+  <text x="622" y="104" fill="#E2E8F0" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11.5">"Java 21 · Python · SQL"</text>
+
+  <text x="528" y="129" fill="#64748B" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11.5">vector_idx  </text>
+  <text x="622" y="129" fill="#34D399" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11.5">"177,321 vec (4.91ms P95)"</text>
+
+  <text x="528" y="154" fill="#64748B" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11.5">test_suite  </text>
+  <text x="622" y="154" fill="#34D399" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11.5">"18/18 JUnit 5 passing"</text>
+
+  <text x="528" y="179" fill="#64748B" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11.5">public_repo </text>
+  <text x="622" y="179" fill="#E2E8F0" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="11.5">17</text>
+</svg>
